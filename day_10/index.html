@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Images</title>
+    <style>
+        body{
+            background-image: url("plain.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        div{
+            background-image: url("Yak-Himalayas-Nepal.webp");
+            /* background-repeat: no-repeat; */
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML IMAGES</h1>
+    
+     <img src="images.png" alt="facebook" width="40%" height="120" >
+     <h2>FLOATING IMAGES</h2>
+     <div style="height:70vh;border: 5px solid red;">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officia adipisci delectus hic veniam iste at, aliquam conseqatis ab quos dolor rem labore debitis ullam dolorem quaerat, distinctio, exercitationem minus obcaecati.</p>
+<img style="float: right;" src="giphy.gif" alt="robo" usemap="#workmap" height="80%"/>
+     </div>
+     <h3>can you please click on the hidden magic part of animated robot area so you really get a super duper magic in your life..as like me.</h3>
+     <map name="workmap">
+        <area shape="rect" coords="26,0,250,150" target="_blank" href="https://www.digitalpathshalanepal.com/" alt="robo-eye">
+     </map>
+<hr>
+<h4>BACKGROUND IMAGES ON AN HTML ELEMENT</h4>
+
+<h5>HTML PICTURE ELEMENT</h5>
+
+<picture>
+    <source media="(min-width:650px)" srcset="red_car.jpg">
+    <source media="(min-width:1500px)" srcset="vip2.jpg">
+    <img src="vip3.jpg" alt="branded-car">
+</picture>
+
+
+</body>
+</html>
